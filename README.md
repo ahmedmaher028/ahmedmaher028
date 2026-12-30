@@ -3,9 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ahmedmaher028">
-    <img src="https://img.shields.io/badge/GitHub-ahmedmaher028-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <a href="https://linkedin.com/in/ahmedmaher028">
     <img src="https://img.shields.io/badge/LinkedIn-ahmedmaher028-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -174,9 +171,6 @@ Sadat City University — Graduated 2026
 ## 📫 Let's Connect
 
 <p align="center">
-  <a href="https://github.com/ahmedmaher028">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <a href="https://linkedin.com/in/ahmedmaher028">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
